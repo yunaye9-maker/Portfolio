@@ -53,7 +53,7 @@
           <p class="eyebrow">SELECTED PROJECTS / 2025—26</p>
           <h2 id="work-title">A few things I’ve made<span class="brand-dot">.</span></h2>
         </div>
-        <p class="section-aside">A mix of illustration, design, and experiments in making the web feel more human.</p>
+        <p class="section-aside">A mix of illustration, design, and experiments in making the web feel more alive.</p>
       </div>
       <div class="project-grid">
         <article class="project-card project-feature">
@@ -64,6 +64,7 @@
           <div class="project-meta"><span>01 / ILLUSTRATION</span><span>2026</span></div>
           <h3>Bhaalspawn</h3>
           <p>Character-focused vector artwork inspired by Baldur’s Gate 3, created in Adobe Illustrator.</p>
+          <a class="projectlink" href="devlogone.html" aria-label="Website for Bhaalspawn">Explore Project <span aria-hidden="true">↗</span></a>
         </article>
         <article class="project-card">
           <button class="project-image" type="button" data-image="images/vectorportrait.png" data-title="Self portrait — vector illustration" aria-label="View self portrait vector illustration">
@@ -73,6 +74,7 @@
           <div class="project-meta"><span>02 / VECTOR ART</span><span>MMA 100</span></div>
           <h3>Self portrait</h3>
           <p>A hand-planned, anime-inspired vector portrait exploring line, shape, and personal style.</p>
+          <a class="projectlink" href="devlogtwo.html" aria-label="Website for Self portrait">Explore Project <span aria-hidden="true">↗</span></a>
         </article>
         <article class="project-card">
           <button class="project-image" type="button" data-image="images/WebDesignMidterm.png" data-title="Catpedia — website design" aria-label="View Catpedia website design">
@@ -82,6 +84,7 @@
           <div class="project-meta"><span>03 / WEB DESIGN</span><span>MMP 240</span></div>
           <h3>Catpedia</h3>
           <p>A friendly cat-themed site concept with custom branding, a history page, and nine cat profiles.</p>
+          <a class="projectlink" href="https://yunaye9-maker.github.io/Midterm/" aria-label="Website for Catpedia">Explore Project <span aria-hidden="true">↗</span></a>
         </article>
         <article class="project-card">
           <button class="project-image" type="button" data-image="images/Line_Logo.png" data-title="DNR Studio Game Logo" aria-label="View DNR Studio Game Logo">
@@ -91,6 +94,7 @@
           <div class="project-meta"><span>03 / WEB DESIGN</span><span>MMP 240</span></div>
           <h3>DNR Studio Game Logo</h3>
           <p>An internship project creating a game logo for a studio.</p>
+          <a class="projectlink" href="devlogthree.html" aria-label="Website for DNR Studio Game Logo">Explore Project <span aria-hidden="true">↗</span></a>
         </article>
 
         <article class="project-card">
@@ -101,6 +105,7 @@
           <div class="project-meta"><span>04 / VECTOR ART</span><span>MMA 110</span></div>
           <h3>Vector Outfit</h3>
           <p>A stylized character illustration exploring costume design, silhouette, and expressive vector detailing.</p>
+          <a class="projectlink" href="devlogfour.html" aria-label="Website for Vector Outfit">Explore Project <span aria-hidden="true">↗</span></a>
         </article>
 
         <article class="project-card">
@@ -111,6 +116,7 @@
           <div class="project-meta"><span>05 / VIDEO</span><span>2025</span></div>
           <h3>Magic Artifacts</h3>
           <p>An experimental motion study blending atmospheric visuals, surreal textures, and artifact-inspired storytelling.</p>
+          <a class="projectlink" href="devlogfive.html" aria-label="Website for Magic Artifacts">Explore Project <span aria-hidden="true">↗</span></a>
         </article>
 
         <article class="project-card">
@@ -121,6 +127,7 @@
           <div class="project-meta"><span>06 / AUDIO</span><span>2025</span></div>
           <h3>1800s Affair</h3>
           <p>A short sound-driven piece built around mood, tension, and an old-world romantic atmosphere.</p>
+          <a class="projectlink" href="devlogsix.html" aria-label="Website for 1800s Affair">Explore Project <span aria-hidden="true">↗</span></a>
         </article>
       </div>
     </section>
@@ -215,6 +222,7 @@
         const image = document.createElement("img");
         image.src = source;
         image.alt = element.querySelector("img")?.alt || "";
+        if (source === "images/Line_Logo.png") image.classList.add("dialog-logo");
         dialogMedia.appendChild(image);
       }
 
